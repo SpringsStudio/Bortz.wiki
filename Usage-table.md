@@ -24,4 +24,4 @@
 | n+1 |              | Show "You are the winner" message |
 
 ### Use case diagram
-![](https://github.com/SpringsStudio/Bortz/blob/master/plan/UsecaseDiagram.png)
+![](https://github.com/SpringsStudio/Bortz/blob/master/plan/usage/UsecaseDiagram.png)
