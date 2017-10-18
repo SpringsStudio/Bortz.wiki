@@ -1,1 +1,1 @@
-![](https://github.com/SpringsStudio/Bortz/blob/master/plan/UIMockup.png)
+![](https://github.com/SpringsStudio/Bortz/blob/master/plan/UI/UIMockup.png)
