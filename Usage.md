@@ -25,3 +25,6 @@
 
 ### Use case diagram
 ![](https://github.com/SpringsStudio/Bortz/blob/master/plan/usage/UsecaseDiagram.png)
+
+### Sequence diagram
+![](https://github.com/SpringsStudio/Bortz/blob/master/plan/UML/SequenceDiagram.png)
